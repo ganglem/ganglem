@@ -37,7 +37,7 @@
 <p>
  <img src="https://github.com/ganglem/ROPAgen/blob/dev/public/star.svg" width="50" align="left" hspace="10">
  <p>
-   <h3><a href="https://ganglem.space">ROPAgen</a></h3>
+   <h3><a href="https://ropagen.eu">ROPAgen</a></h3>
    LLM-driven tool at Ulm University’s DBIS institute to generate GDPR-compliant ROPA documents.
  </p>
 </p>
