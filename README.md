@@ -8,17 +8,8 @@
 - 🟦 https://www.linkedin.com/in/emilijak/
 
 ## 🥞 Tech Stack
-
 <p align="center">
-<img src="https://skillicons.dev/icons?i=kafka,docker,supabase,next,react"/>
-</p>
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=py,ts,tailwind"/>
-</p>
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=kali,idea,pycharm,ps"/>
+<img src="https://skillicons.dev/icons?i=ts,, py, react, docker, ps, kali, next"/>
 </p>
 
 
@@ -34,6 +25,6 @@
 
 ## 🎉 Stats
 
-<p>>
+<p>
  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ganglem&theme=tokyonight&show_icons=true&hide_border=true&layout=compact" height=150>
 </p>
