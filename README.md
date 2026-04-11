@@ -25,34 +25,12 @@
 ## ✨ Current Projects 
 
 <p>
- <img src="https://github.com/ganglem/findme/blob/main/public/images/icon.svg" width="50" align="left" hspace="10">
- <p>
-   <h3><a href="https://github.com/ganglem/findme">Find.me</a></h3>
-   Your digital festival companion.
- </p>
-</p>
-
----
-
-<p>
  <img src="https://github.com/ganglem/ROPAgen/blob/dev/public/star.svg" width="50" align="left" hspace="10">
  <p>
    <h3><a href="https://ropagen.eu">ROPAgen</a></h3>
    LLM-driven tool at Ulm University’s DBIS institute to generate GDPR-compliant ROPA documents.
  </p>
 </p>
-
----
-
-<p>
- <img src="https://bierturnier.de/icon.png" width="50" align="left" hspace="10">
- <p>
-   <h3><a href="https://BierTurnier.de">BierTurnier</a></h3>
-   A web application for creating and tracking beer pong tournaments with friends.
- </p>
-</p>
-
-
 
 ## 🎉 Stats
 
